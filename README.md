@@ -67,6 +67,7 @@ Download the complete catalog with prices, ratings, and best-use cases for each 
 | [Make](https://make.com) | Free / $9/mo | Visual automation | ★★★★★ |
 | [n8n](https://n8n.io) | Free / $20/mo | Open-source automation | ★★★★★ |
 | [Raycast](https://raycast.com) | Free / $8/mo | AI launcher | ★★★★★ |
+| [ReMynd](https://remyndai.com) | Freemium | Local photographic memory for your Mac and AI agents | — |
 
 ## Research & Education
 
