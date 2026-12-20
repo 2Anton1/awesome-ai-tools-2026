@@ -88,6 +88,7 @@ Download the complete catalog with prices, ratings, and best-use cases for each 
 | [Hugging Face](https://huggingface.co) | Free / $9/mo | Model hub | ★★★★★ |
 | [Pinecone](https://pinecone.io) | Free / $70/mo | Vector database | ★★★★★ |
 | [Replicate](https://replicate.com) | Pay per use | Run AI models in cloud | ★★★★★ |
+| [SealedIn](https://sealedin.ai) | Free MCP discovery; prepaid inference | Privacy-focused AI routing without registration, with uncensored models and abliterated routes | Not rated |
 
 ## 🎁 Free AI Products
 
