@@ -67,7 +67,8 @@ Download the complete catalog with prices, ratings, and best-use cases for each 
 | [Make](https://make.com) | Free / $9/mo | Visual automation | ★★★★★ |
 | [n8n](https://n8n.io) | Free / $20/mo | Open-source automation | ★★★★★ |
 | [Raycast](https://raycast.com) | Free / $8/mo | AI launcher | ★★★★★ |
-
+- [Hadj Studio Automation Audit Suite](https://apify.com/hadj_studio/hadj-studio-automation-audit-suite) — Remote MCP Server & 5 live Apify Actors for Supabase RLS security, Shopify GMC SEO/Schema, HubSpot/GHL CRM lead deduplication, and n8n workflow audits ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
+- 
 ## Research & Education
 
 | Tool | Price | Best For | Rating |
