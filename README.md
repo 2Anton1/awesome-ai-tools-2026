@@ -52,6 +52,7 @@ Download the complete catalog with prices, ratings, and best-use cases for each 
 | [Pika Labs](https://pika.art) | Free / $10/mo | Text to video | ★★★★☆ |
 | [Descript](https://descript.com) | Free / $24/mo | AI podcast editing | ★★★★★ |
 | [ElevenLabs](https://elevenlabs.io) | Free / $5/mo | AI voice generation | ★★★★★ |
+| [LobbyClip](https://www.lobbyclip.com/) | $4.99 per 480p video / $8.99 per 720p video | Two-photo duo scenes for friends, couples and pets | Not independently rated |
 | [Suno](https://suno.com) | Free / $10/mo | AI music generation | ★★★★☆ |
 | [Opus Clip](https://opus.pro) | Free / $19/mo | Long video to shorts | ★★★★★ |
 | [CapCut](https://capcut.com) | Free / $8/mo | AI video editing | ★★★★★ |
