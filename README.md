@@ -16,6 +16,7 @@ Download the complete catalog with prices, ratings, and best-use cases for each 
 |------|-------|----------|--------|
 | [ChatGPT](https://chat.openai.com) | Free / $20/mo | General writing, brainstorming | ★★★★★ |
 | [Claude](https://claude.ai) | Free / $20/mo | Long-form writing, analysis | ★★★★★ |
+| [Seb AI](https://sebaioffical.lovable.app) | Free | Free AI chat | ★★★★☆ 
 | [Jasper](https://jasper.ai) | From $39/mo | Marketing copy | ★★★★☆ |
 | [Copy.ai](https://copy.ai) | Free / $36/mo | Marketing copy | ★★★★☆ |
 | [Grammarly](https://grammarly.com) | Free / $12/mo | Grammar & style | ★★★★★ |
