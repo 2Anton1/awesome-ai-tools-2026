@@ -50,6 +50,7 @@ Download the complete catalog with prices, ratings, and best-use cases for each 
 |------|-------|----------|--------|
 | [Runway ML](https://runwayml.com) | Free / $15/mo | AI video generation | ★★★★☆ |
 | [Pika Labs](https://pika.art) | Free / $10/mo | Text to video | ★★★★☆ |
+| [GenPlenty](https://genplenty.com/) | Lite $67.20 first year, then $96/yr | Image-to-video with camera directions | Unrated |
 | [Descript](https://descript.com) | Free / $24/mo | AI podcast editing | ★★★★★ |
 | [ElevenLabs](https://elevenlabs.io) | Free / $5/mo | AI voice generation | ★★★★★ |
 | [Suno](https://suno.com) | Free / $10/mo | AI music generation | ★★★★☆ |
